@@ -1,0 +1,65 @@
+.	container {
+		max-width: 720px;
+		margin: 40px auto;
+		padding: 0 16px;
+		font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+	}
+
+	.todo-form {
+		display: grid;
+		grid-template-columns: 1fr 1fr 140px 140px auto auto;
+		gap: 8px;
+		margin-bottom: 16px;
+	}
+
+	.todo-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: grid;
+		gap: 8px;
+	}
+
+	.todo-item {
+		display: grid;
+		grid-template-columns: 24px 1fr auto auto;
+		gap: 8px;
+		align-items: center;
+		padding: 8px 12px;
+		border: 1px solid #e5e7eb;
+		border-radius: 8px;
+	}
+
+	.todo-item .title {
+		font-weight: 600;
+		margin-right: 8px;
+	}
+
+	.todo-item .desc {
+		color: #6b7280;
+		margin-right: 8px;
+	}
+
+	.todo-item .priority {
+		border-radius: 6px;
+		padding: 2px 8px;
+		font-size: 12px;
+		margin-right: 8px;
+		text-transform: uppercase;
+	}
+
+	.todo-item .priority.low { background: #ecfeff; color: #0369a1; }
+	.todo-item .priority.medium { background: #fef9c3; color: #92400e; }
+	.todo-item .priority.high { background: #fee2e2; color: #b91c1c; }
+
+	.todo-item .due { color: #374151; font-size: 12px; margin-right: 8px; }
+
+	.todo-item.completed .title { text-decoration: line-through; color: #9ca3af; }
+
+	.filters { display: flex; gap: 8px; margin: 12px 0; }
+
+	.actions { display: flex; gap: 8px; }
+
+	.error { color: #dc2626; }
+
+
